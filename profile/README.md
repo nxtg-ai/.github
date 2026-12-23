@@ -4,11 +4,11 @@
 
 ## Faultline
 
-Faultline checks the claims and citations in AI output against real sources, across multiple AI providers, and maps the findings to frameworks like the EU AI Act and NIST AI RMF. [Check an AI draft free](https://faultline.nxtg.ai) at faultline.nxtg.ai.
+Faultline checks the claims and citations in AI output against real sources. [Check an AI draft free](https://faultline.nxtg.ai) at faultline.nxtg.ai.
 
 ### Faultline Enterprise
 
-Faultline Enterprise is the full platform: a REST API with key management and multi-tenant usage, an MCP server and a Python client, deployed with your rollout, a Terraform provider and a GitHub Action, multi-model consensus verification, a tamper-evident audit log, a risk register and human sign-off (mapped to EU AI Act Articles 9, 12 and 14), custom frameworks and dedicated support. Plans: [faultline.nxtg.ai/pricing](https://faultline.nxtg.ai/pricing). Alpha: limits and features may change; no SLA.
+Faultline Enterprise is the full platform: a REST API with key management and multi-tenant usage, an MCP server and a Python client, deployed with your rollout, a Terraform provider and a GitHub Action, multi-model consensus verification, a tamper-evident audit log, a risk register and human sign-off, and dedicated support. Plans: [faultline.nxtg.ai/pricing](https://faultline.nxtg.ai/pricing). Alpha: limits and features may change; no SLA.
 
 ### Faultline Enterprise Rollout
 
