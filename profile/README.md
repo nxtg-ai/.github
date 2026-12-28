@@ -8,7 +8,7 @@ Faultline checks the claims and citations in AI output against real sources. [Ch
 
 ### Faultline Enterprise
 
-Faultline Enterprise is the full platform: a REST API with key management and multi-tenant usage, an MCP server and a Python client, deployed with your rollout, a Terraform provider and a GitHub Action, multi-model consensus verification, a tamper-evident audit log, a risk register and human sign-off, and dedicated support. Plans: [faultline.nxtg.ai/pricing](https://faultline.nxtg.ai/pricing). Alpha: limits and features may change; no SLA.
+Faultline Enterprise is the full platform: a REST API with key management and multi-tenant usage, an MCP server and a Python client, set up with your rollout, a Terraform provider and a GitHub Action, multi-model consensus verification, a tamper-evident audit log, a risk register and human sign-off, and dedicated support. Plans: [faultline.nxtg.ai/pricing](https://faultline.nxtg.ai/pricing). Alpha: limits and features may change; no SLA.
 
 ### Faultline Enterprise Rollout
 
