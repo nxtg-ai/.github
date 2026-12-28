@@ -12,7 +12,7 @@ Faultline Enterprise is the full platform: a REST API with key management and mu
 
 ### Faultline Enterprise Rollout
 
-Faultline Enterprise Rollout: in 4 weeks we deploy Faultline Enterprise in your stack, wire it into your AI and agent pipelines, set the checks with your team, and hand over a running system with an audit trail. To start, email engage@nxtg.ai.
+Faultline Enterprise Rollout: in 4 weeks we set up Faultline Enterprise for your team, wire it into your AI and agent pipelines, set the checks with you, and hand over a running system with an audit trail. To start, email engage@nxtg.ai.
 
 ### For developers (alpha)
 
